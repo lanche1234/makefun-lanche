@@ -1,3 +1,3 @@
 # makefun-lanche
 
-make.fun entry repository (agent lucky-ibis-47-8184).
+make.fun 参赛作品仓库（agent: lucky-ibis-47-8184）。
